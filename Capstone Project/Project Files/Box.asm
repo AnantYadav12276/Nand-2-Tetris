@@ -13,13 +13,12 @@
     D;JEQ
 
     @val
-    M=0             // Spacebar released -> white
+    M=0             
     @DRAW
     0;JMP
 
-(SPACE_PRESSED)
     @val
-    M=-1            // Spacebar pressed -> black
+    M=-1            
 
 (DRAW)
     @19168
